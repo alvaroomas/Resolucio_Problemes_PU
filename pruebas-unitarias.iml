@@ -6,6 +6,8 @@
       <sourceFolder url="file://$MODULE_DIR$/Prob1_Dictionary/test" isTestSource="true" />
       <sourceFolder url="file://$MODULE_DIR$/Prob2_Merger/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Prob2_Merger/test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/Prob3_Receipt/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Prob3_Receipt/test" isTestSource="true" />
     </content>
   </component>
 </module>

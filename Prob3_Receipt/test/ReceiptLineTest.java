@@ -20,9 +20,9 @@ public class ReceiptLineTest {
     //NO VA!?
     @Test
     void calculateTotalLineTest(){
-        assertEquals(new BigDecimal(20.50), new ReceiptLine(new BigDecimal(20.50), 1).getTotalLine());
-        assertEquals(new BigDecimal(25.00), new ReceiptLine(new BigDecimal(12.50), 2).getTotalLine());
-        assertEquals(new BigDecimal(33.60), new ReceiptLine(new BigDecimal(11.1999), 3).getTotalLine());
+        assertEquals(0, new BigDecimal("20.50").compareTo(new ReceiptLine(new BigDecimal("20.50"), 1).getTotalLine()));
+        assertEquals(0, new BigDecimal("25.00").compareTo(new ReceiptLine(new BigDecimal("12.50"), 2).getTotalLine()));
+        assertEquals(0, new BigDecimal("33.60").compareTo(new ReceiptLine(new BigDecimal("11.1999"), 3).getTotalLine()));
 
     }
 

@@ -16,7 +16,11 @@ public class Receipt {
         this.total = line.getTotalLine().setScale(2, RoundingMode.HALF_UP).add(this.total);
     }
 
-    public void addTaxes(BigDecimal percent){
+    public void addTaxes(BigDecimal percent) throws IsClosedException{
+        checkIsOpen();
+        if(percent.compareTo(new BigDecimal(".5")) > 0){
+            throw new AbusiveTaxesException("Taxes cannot be more than 50%");
+        }
         BigDecimal taxes = this.total.multiply(percent);
         this.total = this.total.add(taxes).setScale(2, RoundingMode.HALF_UP);
         this.isOpen = false;
@@ -28,5 +32,10 @@ public class Receipt {
 
     private void checkIsOpen(){
         if(this.isOpen == false){ throw new IsClosedException("Receipt closed"); }
+    }
+
+
+    public void setIsOpen(boolean isOpen){
+        this.isOpen = isOpen;
     }
 }

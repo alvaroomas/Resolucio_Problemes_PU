@@ -8,6 +8,8 @@
       <sourceFolder url="file://$MODULE_DIR$/Prob2_Merger/test" isTestSource="true" />
       <sourceFolder url="file://$MODULE_DIR$/Prob3_Receipt/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Prob3_Receipt/test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/Prob5_ReceiptSearchable/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Prob5_ReceiptSearchable/test" isTestSource="true" />
     </content>
   </component>
 </module>
